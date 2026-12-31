@@ -1,32 +1,51 @@
-# React + TypeScript + Vite
+# bloodGlass
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Directory for desktop, mobile, Wasm, and CLI apps written in the [Blood](https://blood-lang.org/) programming language.
 
-Currently, two official plugins are available:
+Auto-indexed directly from GitHub every 6 hours, with release metadata, SHA-256 digests, platform tags, and quick install commands.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- **Auto-indexed catalog** — Discovers public Blood repositories and releases via GitHub Search & GraphQL (`scripts/auto-index-github.py`) and updates `public/data/indexed-apps.json` and `public/data/indexed-releases.json` on a schedule.
+- **Fast filtering & search** — Filter by platform (`Windows`, `Linux`, `macOS`, `Wasm`, `Mobile`, `CLI`), trust status (`verified` / `unverified`), or search by app name, author, compiler version, or SHA-256 digest (`/` to focus search, `Esc` to close dialogs).
+- **Release & checksum inspection** — View release tags, asset sizes, install commands, and copyable SHA-256 digests on each app page.
+- **Submit a repository** — Modal flow for submitting public Blood repositories.
+- **Design system** — Styled after `blood-lang.org` with translucent frosted-glass surfaces; see [DESIGN.md](./DESIGN.md).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Getting Started
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+### Scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the Vite development server |
+| `npm run build` | Type-check (`tsc -b`) and build for production |
+| `npm run preview` | Preview the production build locally |
+| `npm run start` | Serve `dist/` with the Node static server (`server.mjs`) |
+| `npm run lint` | Run Oxlint |
+
+## Auto-Indexing
+
+The GitHub Actions workflow [`.github/workflows/auto-index.yml`](./.github/workflows/auto-index.yml) runs `scripts/auto-index-github.py` every 6 hours (and on manual `workflow_dispatch`) to refresh the catalog and commit changes when detected.
+
+To run the indexer locally (requires Python 3.12+ and a `GH_TOKEN` or authenticated `gh` CLI):
+
+```bash
+python3 scripts/auto-index-github.py
+```
+
+## Links
+
+- **Repository:** https://github.com/Dsp023/bloodglass
+- **Blood Language:** https://blood-lang.org/
+- **Blood Changelog:** https://blood-lang.org/changelog.html
+- **Discord:** https://discord.gg/blood-lang
+
+## Note
+
+Early pre-alpha ecosystem. Verify checksums and audit third-party binaries before using them in production.

@@ -439,7 +439,7 @@ export function App() {
             </a>
             <span>·</span>
             <a
-              href="https://github.com/anomalyco/blood"
+              href="https://github.com/Dsp023/bloodglass"
               target="_blank"
               rel="noopener noreferrer"
             >

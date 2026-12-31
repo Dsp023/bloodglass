@@ -114,7 +114,7 @@ export function TopBar({
               changelog
             </a>
             <a
-              href="https://github.com/anomalyco/blood"
+              href="https://github.com/Dsp023/bloodglass"
               target="_blank"
               rel="noopener noreferrer"
             >

@@ -10,7 +10,7 @@ const COMMANDS: Record<InstallMode, { prompt: string; code: string }> = {
   },
   agent: {
     prompt: '>',
-    code: 'set up bloodGlass from https://github.com/anomalyco/blood and verify packages before installing.',
+    code: 'set up bloodGlass from https://github.com/Dsp023/bloodglass and verify packages before installing.',
   },
 };
 
