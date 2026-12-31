@@ -1,0 +1,71 @@
+:root {
+  /* Extracted blood-lang.org tokens */
+  --bs-ground: #0a0a0a;
+  --bs-ground-deep: #090909;
+  --bs-head-ink: #f2f2f2;
+  --bs-body-ink: #e3e1dd;
+  --bs-ink-2: #a2a2a2;
+  --bs-ink-3: #898989;
+  --bs-red: #dc1f3a;
+  --bs-kick-ink: #e8324c;
+  --bs-warn: #ff4258;
+  --bs-rule: #1d1d1d;
+  --bs-rule-soft: #1a1a1a;
+
+  /* bloodGlass frosted-glass extensions */
+  --glass-bg: rgba(16, 16, 18, 0.72);
+  --glass-bg-strong: rgba(10, 10, 11, 0.86);
+  --glass-bg-hover: rgba(24, 24, 27, 0.82);
+  --glass-inset: rgba(8, 8, 9, 0.68);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-border-strong: rgba(255, 255, 255, 0.18);
+  --glass-blur: blur(14px) saturate(120%);
+  --glass-blur-strong: blur(20px) saturate(130%);
+
+  /* Semantic trust tones (paired with icon + text) */
+  --trust-verified: #4cd495;
+  --trust-verified-bg: rgba(76, 212, 149, 0.1);
+  --trust-verified-border: rgba(76, 212, 149, 0.34);
+
+  --trust-unverified: #e8b058;
+  --trust-unverified-bg: rgba(232, 176, 88, 0.1);
+  --trust-unverified-border: rgba(232, 176, 88, 0.34);
+
+  /* Typography — blood-lang.org stack */
+  --bs-text: "OpenMono Kinky", "OpenMono Kinky Fallback", "Open Mono", "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --bs-head-face: "OpenMono Cond", "OpenMono Cond Signs", "OpenMono Cond Fallback", var(--bs-text);
+  --bs-wordmark: "Anton", Impact, "Arial Narrow Bold", sans-serif;
+
+  --bs-fs: clamp(14px, 13.5px + 0.1vw, 15px);
+  --bs-lh: 1.65;
+  --bs-head-line: calc(1.62 * var(--bs-fs));
+  --bs-head-track: 0.04em;
+  --bs-head-weight: 500;
+
+  --text-xs: 0.75rem;   /* 12px */
+  --text-sm: 0.8125rem; /* 13px */
+  --text-base: var(--bs-fs);
+  --text-lg: 1.125rem;  /* 18px */
+  --text-xl: 1.3rem;
+  --text-hero: clamp(2.1rem, 4.5vw, 3.2rem);
+
+  /* Spacing — blood-lang.org scale */
+  --bs-s1: 8px;
+  --bs-s2: 16px;
+  --bs-s3: 32px;
+  --bs-s4: 48px;
+  --bs-s5: 64px;
+  --bs-gutter: clamp(16px, 4vw, 48px);
+  --bs-page: calc(1200px + 2 * var(--bs-gutter));
+
+  /* Sharp editorial radii */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+
+  /* Focus ring */
+  --focus-ring: 0 0 0 2px var(--bs-ground), 0 0 0 4px var(--bs-red);
+
+  /* Timing */
+  --transition-fast: 140ms ease;
+}
